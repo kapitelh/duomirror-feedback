@@ -1,0 +1,43 @@
+name: "Fehler melden / Report a bug"
+description: "Ein Problem beim Installieren oder Verwenden melden. Report a problem installing or using DuoMirror."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Öffentliche Meldung / Public report. Für private Anliegen / For private support: buero@kapitelh.ch."
+  - type: textarea
+    id: observed
+    attributes:
+      label: "Was ist passiert? / What happened?"
+      description: "Welche Funktion war betroffen? Which feature were you using?"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "Schritte / Steps to reproduce"
+      description: "Wie lässt sich das Problem wiederholen? How can we reproduce it?"
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Erwartetes Ergebnis / Expected result"
+      description: "Was hätten Sie erwartet? What did you expect?"
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Plattform / Platform"
+      description: "Welche Plattform betrifft die Meldung? Which platform is affected?"
+      options: ["Windows", "macOS", "Linux", "iPhone / iPad", "Website", "Mehrere / Multiple"]
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "DuoMirror-Version / Version"
+      description: "Falls bekannt, nennen Sie die Version auf beiden Geräten. If known, include the version on both devices."
+    validations:
+      required: false

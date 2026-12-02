@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Privater Kontakt / Private support"
+    url: https://duomirror.kapitelh.ch/support/
+    about: "Für persönliche oder sicherheitsrelevante Anliegen. For private or security-related reports."

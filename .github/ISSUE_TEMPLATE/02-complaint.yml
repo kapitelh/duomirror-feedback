@@ -1,0 +1,36 @@
+name: "Beschwerde / Complaint"
+description: "Eine Erfahrung mit DuoMirror schildern. Tell us about your experience with DuoMirror."
+labels: ["complaint"]
+body:
+  - type: markdown
+    attributes:
+      value: "Öffentliche Meldung / Public report. Für private Anliegen / For private support: buero@kapitelh.ch."
+  - type: textarea
+    id: experience
+    attributes:
+      label: "Ihre Erfahrung / Your experience"
+      description: "Was lief für Sie schlecht? What went wrong for you?"
+    validations:
+      required: true
+  - type: textarea
+    id: resolution
+    attributes:
+      label: "Gewünschte Verbesserung / Desired outcome"
+      description: "Was würde Ihnen helfen? What would help?"
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Plattform / Platform"
+      description: "Welche Plattform betrifft die Meldung? Which platform is affected?"
+      options: ["Windows", "macOS", "Linux", "iPhone / iPad", "Website", "Mehrere / Multiple"]
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "DuoMirror-Version / Version"
+      description: "Falls bekannt, nennen Sie die Version auf beiden Geräten. If known, include the version on both devices."
+    validations:
+      required: false

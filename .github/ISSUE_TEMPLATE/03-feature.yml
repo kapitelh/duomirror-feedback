@@ -1,0 +1,29 @@
+name: "Funktion wünschen / Request a feature"
+description: "Eine Verbesserung vorschlagen. Suggest an improvement."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Öffentliche Meldung / Public report. Für private Anliegen / For private support: buero@kapitelh.ch."
+  - type: textarea
+    id: need
+    attributes:
+      label: "Ziel / Goal"
+      description: "Was möchten Sie mit DuoMirror tun? What would you like to do with DuoMirror?"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Vorschlag / Suggestion"
+      description: "Wie könnte das für Sie funktionieren? How could this work for you?"
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Plattform / Platform"
+      description: "Welche Plattform betrifft die Meldung? Which platform is affected?"
+      options: ["Windows", "macOS", "Linux", "iPhone / iPad", "Website", "Mehrere / Multiple"]
+    validations:
+      required: false
