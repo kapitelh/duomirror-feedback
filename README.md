@@ -2,7 +2,7 @@
 
 Hier sammelt Kapitel H Fehlerberichte, Beschwerden und Funktionswünsche zu DuoMirror. Beiträge auf Deutsch und Englisch sind willkommen.
 
-- [Feedback einreichen](https://github.com/kapitelh/duomirror-feedback/issues/new/choose)
+- [Feedback ohne Anmeldung einreichen](https://duomirror.kapitelh.ch/feedback/)
 - [Vorhandene Meldungen durchsuchen](https://github.com/kapitelh/duomirror-feedback/issues)
 - [DuoMirror herunterladen](https://duomirror.kapitelh.ch/download/)
 
@@ -12,7 +12,7 @@ Beiträge und Anhänge sind öffentlich sichtbar. Für persönliche Anliegen ode
 
 Report a bug, share a complaint or suggest a feature. You can open a ticket in English or German.
 
-- [Submit feedback](https://github.com/kapitelh/duomirror-feedback/issues/new/choose)
+- [Submit feedback without signing in](https://duomirror.kapitelh.ch/en/feedback/)
 - [Browse existing reports](https://github.com/kapitelh/duomirror-feedback/issues)
 - [Download DuoMirror](https://duomirror.kapitelh.ch/en/download/)
 
