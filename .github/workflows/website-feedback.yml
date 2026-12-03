@@ -1,0 +1,27 @@
+name: Website feedback
+on:
+  schedule:
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  id-token: write
+concurrency:
+  group: website-feedback-delivery
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: kapitelh/duomirror-feedback-service
+          ref: fc382b315185327dfbedcd214b8e16d9c9808754
+          ssh-key: ${{ secrets.FEEDBACK_SERVICE_READ_KEY }}
+          persist-credentials: false
+      - run: python3 deliver_feedback.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
